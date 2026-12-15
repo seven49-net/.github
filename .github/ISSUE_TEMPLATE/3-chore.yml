@@ -10,11 +10,10 @@ body:
     validations:
       required: true
   - type: textarea
-    id: tasks
-    attributes:
-      label: Tasks
-      value: "- [ ] "
-  - type: textarea
     id: done-when
     attributes:
       label: Done when
+      description: Testable results, one per line.
+      value: "- [ ] "
+    validations:
+      required: true
