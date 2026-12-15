@@ -1,4 +1,4 @@
-name: Chore
+name: Task
 description: Maintenance, upgrades, tooling, docs.
 type: Task
 body:

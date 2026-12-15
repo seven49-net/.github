@@ -10,6 +10,11 @@ body:
     validations:
       required: true
   - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: A possible solution, if you have one.
+  - type: textarea
     id: done-when
     attributes:
       label: Done when

@@ -13,19 +13,36 @@ body:
     id: actual
     attributes:
       label: What happens
+      description: Include error messages or screenshots.
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected
+      label: What should happen
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Steps to reproduce
-  - type: textarea
-    id: logs
+  - type: dropdown
+    id: environment
     attributes:
-      label: Logs / screenshots
+      label: Environment
+      options:
+        - Prod
+        - Local
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - "Critical: editors can't work, or a site is down"
+        - "High: an important feature is broken, no workaround"
+        - "Medium: broken, but there's a workaround"
+        - "Low: cosmetic or minor"
+    validations:
+      required: true
