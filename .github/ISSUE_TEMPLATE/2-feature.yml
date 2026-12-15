@@ -1,0 +1,24 @@
+name: Feature
+description: New capability.
+type: Feature
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be possible, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: A possible solution, if you have one.
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: Testable results, one per line.
+      value: "- [ ] "
+    validations:
+      required: true

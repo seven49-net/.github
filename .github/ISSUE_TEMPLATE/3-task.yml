@@ -1,0 +1,19 @@
+name: Task
+description: Maintenance, upgrades, tooling, docs.
+type: Task
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What needs to be done.
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: Testable results, one per line.
+      value: "- [ ] "
+    validations:
+      required: true
